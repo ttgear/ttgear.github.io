@@ -11789,6 +11789,39 @@
   ],
   "blades": [
     {
+      "id": "yinhe-pro-01g",
+      "releaseYear": 2026,
+      "name": "PRO-01G（专业 1 号绿芳碳）",
+      "brand": "银河",
+      "brandEn": "Yinhe",
+      "series": "PRO",
+      "price": 389,
+      "priceMin": 389,
+      "priceMax": 428,
+      "currency": "CNY",
+      "image": "https://img.alicdn.com/bao/uploaded/i4/3212369243/O1CN01DN33mw2I9LyVnjlKK_!!4611686018427387227-0-item_pic.jpg",
+      "description": "银河专业 1 号系列的外置绿芳碳进攻底板，区别于蓝芳碳 PRO-01。采用 5 木 + 2 层外置绿芳碳，板厚 5.7-5.8 mm，提供 FL、ST 横板及 CS-V 小柄直板。",
+      "tags": {
+        "brand": ["Yinhe（银河）"],
+        "structure": ["外置纤维"],
+        "material": ["芳碳（ALC）"],
+        "handle": ["FL", "ST", "CS"],
+        "speed": ["OFF+"],
+        "position": ["主动进攻"],
+        "alias": ["银河 PRO-01G", "银河专业一号绿芳碳", "Yinhe Professional No. 1 G"],
+        "structureDetail": ["5 木 + 2 外置绿芳碳；板厚 5.7-5.8 mm"],
+        "materialDetail": ["绿芳碳"],
+        "bladeFormat": ["横板", "直板"]
+      },
+      "sources": [
+        "https://www.dku51.com/article-15186.html",
+        "https://www.dku51.com/price_list-147.html",
+        "https://www.taouq.com/id-ZZa9R6wu6tPDg6nrD8cBdwTVt6-4RDrrQF9MVMm808Sk/"
+      ],
+      "contributors": ["Codex AI 巡检 2026-12-05"],
+      "images": ["https://img.alicdn.com/bao/uploaded/i4/3212369243/O1CN01DN33mw2I9LyVnjlKK_!!4611686018427387227-0-item_pic.jpg"]
+    },
+    {
       "id": "yinhe-sun-wen-afc-g",
       "releaseDate": "2026-10-05",
       "name": "孙闻 AFC-G（绿芳碳内置）",
