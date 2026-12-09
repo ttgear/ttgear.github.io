@@ -1,6 +1,116 @@
 {
   "rubbers": [
     {
+      "id": "tibhar-aurus",
+      "name": "AURUS（龙怪兽）",
+      "brand": "挺拔",
+      "brandEn": "TIBHAR",
+      "series": "Aurus",
+      "price": 159,
+      "currency": "CNY",
+      "image": "https://tibhar.info/wp-content/uploads/2022/09/Aurus.jpg",
+      "description": "挺拔 Aurus 系列内能反胶，官方海绵硬度 47.5°，厚度 1.7、1.9 或 2.1 mm，提供红、黑两色；更偏重主动上旋进攻。",
+      "tags": {
+        "brand": [
+          "TIBHAR（挺拔）"
+        ],
+        "position": [
+          "正手"
+        ],
+        "rubberType": [
+          "反胶"
+        ],
+        "sponge": [
+          "蛋糕海绵"
+        ],
+        "thickness": [
+          "1.7",
+          "1.9",
+          "2.1"
+        ],
+        "hardness": [
+          "47.5度"
+        ],
+        "style": [
+          "弧圈",
+          "主动进攻"
+        ],
+        "surface": [
+          "涩性胶面"
+        ],
+        "alias": [
+          "龙怪兽"
+        ]
+      },
+      "sources": [
+        "https://tibhar.info/en/shop/aurus/",
+        "https://www.dku51.com/list-139.html?by=asc&order=price",
+        "https://www.dku51.com/article-9805.html",
+        "https://tieba.baidu.com/p/11274093393"
+      ],
+      "contributors": [
+        "Codex AI 巡检 2026-12-10"
+      ],
+      "images": [
+        "https://tibhar.info/wp-content/uploads/2022/09/Aurus.jpg"
+      ]
+    },
+    {
+      "id": "tibhar-aurus-soft",
+      "name": "AURUS SOFT（龙啸）",
+      "brand": "挺拔",
+      "brandEn": "TIBHAR",
+      "series": "Aurus",
+      "price": 162,
+      "currency": "CNY",
+      "image": "https://tibhar.info/wp-content/uploads/2022/09/Aurus_Soft.jpg",
+      "description": "挺拔 Aurus 系列内能反胶，官方海绵硬度 42.5°，厚度 1.7、1.9 或 2.1 mm，提供红、黑两色；比标准版海绵更软，厂商定位偏控制与稳定弧圈。",
+      "tags": {
+        "brand": [
+          "TIBHAR（挺拔）"
+        ],
+        "position": [
+          "反手"
+        ],
+        "rubberType": [
+          "反胶"
+        ],
+        "sponge": [
+          "蛋糕海绵"
+        ],
+        "thickness": [
+          "1.7",
+          "1.9",
+          "2.1"
+        ],
+        "hardness": [
+          "42.5度"
+        ],
+        "style": [
+          "弧圈",
+          "控制"
+        ],
+        "surface": [
+          "涩性胶面"
+        ],
+        "alias": [
+          "龙啸"
+        ]
+      },
+      "sources": [
+        "https://tibhar.info/en/shop/aurus-soft/",
+        "https://www.dku51.com/list-139.html?by=asc&order=price",
+        "https://www.dku51.com/article-9805.html",
+        "https://tieba.baidu.com/p/11274093393"
+      ],
+      "contributors": [
+        "Codex AI 巡检 2026-12-10"
+      ],
+      "images": [
+        "https://tibhar.info/wp-content/uploads/2022/09/Aurus_Soft.jpg"
+      ]
+    },
+    {
       "id": "stiga-dna-hybrid-55",
       "releaseYear": 2026,
       "name": "DNA Hybrid 55（DNA 混动 55）",
