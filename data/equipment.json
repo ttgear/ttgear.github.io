@@ -11899,6 +11899,65 @@
   ],
   "blades": [
     {
+      "id": "yasaka-athlete-spin-pro",
+      "name": "Athlete Spin Pro（竞技者 Spin Pro）",
+      "brand": "亚萨卡",
+      "brandEn": "YASAKA",
+      "series": "Athlete",
+      "price": 845,
+      "currency": "CNY",
+      "image": "https://img.dku51.com/upload/20231009/20231009112307549.jpg",
+      "description": "亚萨卡竞技者系列的外置纤维底板。商城标注 5 木 + 2 层外置芳碳、约 6.0 mm 厚、87±5 g，提供 FL 横板和 CS 直板，定位弧圈结合快攻。与内置结构的竞技者 Power Pro 为不同型号。",
+      "tags": {
+        "brand": [
+          "YASAKA（亚萨卡）"
+        ],
+        "structure": [
+          "外置纤维"
+        ],
+        "material": [
+          "芳碳（ALC）"
+        ],
+        "position": [
+          "快攻弧圈",
+          "弧圈"
+        ],
+        "handle": [
+          "FL",
+          "CS"
+        ],
+        "speed": [
+          "OFF"
+        ],
+        "alias": [
+          "竞技者旋转",
+          "竞技者 SPIN PRO",
+          "亚萨卡 Spin Pro"
+        ],
+        "structureDetail": [
+          "5 木 + 2 层外置芳碳；厚约 6.0 mm"
+        ],
+        "weightDetail": [
+          "87±5 g（商城标注）"
+        ],
+        "bladeFormat": [
+          "横板",
+          "直板"
+        ]
+      },
+      "sources": [
+        "https://www.dku51.com/goods-4608.html",
+        "https://ttshop.cn/goods.php?id=5637",
+        "https://tieba.baidu.com/p/11278548766"
+      ],
+      "contributors": [
+        "Codex AI 巡检 2026-12-11"
+      ],
+      "images": [
+        "https://img.dku51.com/upload/20231009/20231009112307549.jpg"
+      ]
+    },
+    {
       "id": "yinhe-pro-01g",
       "releaseYear": 2026,
       "name": "PRO-01G（专业 1 号绿芳碳）",
