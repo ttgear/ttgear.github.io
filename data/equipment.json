@@ -6001,8 +6001,8 @@
       "contributors": [
         "Codex research"
       ],
-      "image": "https://revspin.net/assets/table-tennis-images/rubbers/yasaka-rakza-x.jpg",
-      "description": "Rakza 系速度和旋转增强款，适合正反手主动进攻。",
+      "image": "https://ivrjzzuqlrczlvawkkys.supabase.co/storage/v1/object/public/product-images/b28fc727-cc53-4e7e-b078-67153df4e4f5/imported/2024/09/rubber-rakza-x-eb0894dc.bs2_1333x1333.jpg",
+      "description": "亚萨卡 Rakza X（B-82）采用 NSS 高摩擦胶面，德国制造。日本官网标注海绵硬度 45–50 度；品牌国际商城列出 1.8 mm、2.0 mm 和 Max 三种厚度。",
       "tags": {
         "brand": [
           "YASAKA（亚萨卡）"
@@ -6018,11 +6018,17 @@
           "蛋糕海绵"
         ],
         "thickness": [
+          "1.8",
           "2.0",
           "Max"
         ],
         "hardness": [
-          "中硬"
+          "中硬",
+          "45–50度"
+        ],
+        "alias": [
+          "RKX",
+          "B-82"
         ],
         "style": [
           "弧圈",
@@ -6037,12 +6043,12 @@
         ]
       },
       "sources": [
-        "Yasaka Rakza product line",
-        "Revspin Rakza X listing",
+        "https://www.yasakajp.com/items/rakza-x/",
+        "https://yasakatabletennis.com/products/rakza-x",
         "https://revspin.net/rubber/yasaka-rakza-x.html"
       ],
       "images": [
-        "https://revspin.net/assets/table-tennis-images/rubbers/yasaka-rakza-x.jpg"
+        "https://ivrjzzuqlrczlvawkkys.supabase.co/storage/v1/object/public/product-images/b28fc727-cc53-4e7e-b078-67153df4e4f5/imported/2024/09/rubber-rakza-x-eb0894dc.bs2_1333x1333.jpg"
       ]
     },
     {
